@@ -1,8 +1,23 @@
 {
-  "distribution": "self-hosted",
-  "installUrl": "https://github.com/wenrwa/wenrwa-agent-skills",
-  "documentationUrl": "https://wenrwa.com",
-  "supportUrl": "mailto:ryan@wenrwa.com",
-  "pricing": "free",
-  "categories": ["finance", "trading", "blockchain", "marketplace"]
+  "name": "wenrwa-plugins",
+  "owner": {
+    "name": "Wenrwa, LLC",
+    "email": "ryan@wenrwa.com"
+  },
+  "plugins": [
+    {
+      "name": "wenrwa-agent-skills",
+      "source": ".",
+      "description": "5 Claude Code skills for Solana trading, marketplace bounties, and hosted apps — with auto-configured MCP servers",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "distribution": "self-hosted",
+    "installUrl": "https://github.com/wenrwa/wenrwa-agent-skills",
+    "documentationUrl": "https://wenrwa.com",
+    "supportUrl": "mailto:ryan@wenrwa.com",
+    "pricing": "free",
+    "categories": ["finance", "trading", "blockchain", "marketplace"]
+  }
 }
