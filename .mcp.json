@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "wenrwa-trading": {
+      "command": "npx",
+      "args": ["@wenrwa/mcp-server"],
+      "env": {
+        "WENRWA_API_KEY": "",
+        "WENRWA_API_URL": "https://app.wenrwa.com/api/v1/sdk"
+      }
+    },
+    "wenrwa-marketplace": {
+      "command": "npx",
+      "args": ["@wenrwa/marketplace-mcp"],
+      "env": {
+        "WALLET_KEYPAIR_PATH": "~/.config/solana/id.json"
+      }
+    }
+  }
+}

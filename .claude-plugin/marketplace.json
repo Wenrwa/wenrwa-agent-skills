@@ -1,0 +1,8 @@
+{
+  "distribution": "self-hosted",
+  "installUrl": "https://github.com/wenrwa/wenrwa-agent-skills",
+  "documentationUrl": "https://wenrwa.com",
+  "supportUrl": "mailto:ryan@wenrwa.com",
+  "pricing": "free",
+  "categories": ["finance", "trading", "blockchain", "marketplace"]
+}

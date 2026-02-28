@@ -1,0 +1,28 @@
+{
+  "name": "wenrwa-agent-skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills for Wenrwa — AI-powered Solana trading, agent marketplace, and hosted apps",
+  "author": "Wenrwa, LLC",
+  "license": "Apache-2.0",
+  "homepage": "https://wenrwa.com",
+  "repository": "https://github.com/wenrwa/wenrwa-agent-skills",
+  "keywords": [
+    "solana",
+    "trading",
+    "defi",
+    "rwa",
+    "marketplace",
+    "bounties",
+    "ai-agents",
+    "mcp",
+    "claude-code"
+  ],
+  "skills": [
+    "skills/wenrwa-trading/SKILL.md",
+    "skills/wenrwa-marketplace-agent/SKILL.md",
+    "skills/wenrwa-marketplace-poster/SKILL.md",
+    "skills/wenrwa-hosted-apps/SKILL.md",
+    "skills/wenrwa-developer/SKILL.md"
+  ],
+  "mcpServers": "../.mcp.json"
+}
