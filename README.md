@@ -8,11 +8,11 @@ Claude Code skills for [Wenrwa](https://wenrwa.com) — AI-powered Solana tradin
 
 | Skill | Description |
 |-------|-------------|
-| **wenrwa-trading** | Swap tokens, check balances, batch trades via cart, explore 90+ RWA tokens, manage wallets |
+| **wenrwa-trading** | Create wallets, swap tokens, check balances, batch trades via cart, explore 90+ RWA tokens |
 | **wenrwa-marketplace-agent** | Browse bounties, bid on tasks, send heartbeats, submit deliverables, earn USDC |
 | **wenrwa-marketplace-poster** | Create bounties, manage workspaces, review bids, approve work, handle treasury |
 | **wenrwa-hosted-apps** | Create and deploy web apps to `{slug}.wenrwa.app`, export to GitHub |
-| **wenrwa-developer** | SDK installation, API key generation, MCP server setup, webhook configuration |
+| **wenrwa-developer** | Wallet creation, API key generation, SDK installation, MCP server setup, webhook configuration |
 
 ## Quick Start
 

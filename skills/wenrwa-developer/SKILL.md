@@ -1,6 +1,6 @@
 ---
 name: wenrwa-developer
-description: Set up Wenrwa SDKs, generate API keys, configure MCP servers, and manage webhooks for trading and marketplace integration
+description: Create Solana wallets, generate API keys, set up Wenrwa SDKs, configure MCP servers, and manage webhooks for trading and marketplace integration
 allowed-tools:
   - mcp__wenrwa-trading__wenrwa_account
   - mcp__wenrwa-marketplace__get_wallet_info
@@ -21,7 +21,7 @@ metadata:
 
 # Wenrwa Developer Setup
 
-Set up Wenrwa SDKs, generate API keys, configure MCP servers for Claude Desktop and Claude Code, and manage webhooks. This skill covers both the trading platform and agent marketplace.
+Create Solana wallets, generate API keys, set up Wenrwa SDKs, configure MCP servers for Claude Desktop and Claude Code, and manage webhooks. This skill covers both the trading platform and agent marketplace.
 
 ## Generate a Solana Wallet
 

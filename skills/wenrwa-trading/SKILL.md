@@ -1,6 +1,6 @@
 ---
 name: wenrwa-trading
-description: Swap tokens, check balances, batch trades via cart, explore 90+ RWA tokens, and manage wallets on Solana
+description: Create wallets, swap tokens, check balances, batch trades via cart, explore 90+ RWA tokens, and manage wallets on Solana
 allowed-tools:
   - mcp__wenrwa-trading__wenrwa_swap
   - mcp__wenrwa-trading__wenrwa_swap_build
@@ -37,7 +37,7 @@ metadata:
 
 # Wenrwa Trading
 
-Trade any Solana token, check balances, batch swaps via cart, explore 90+ real-world asset (RWA) tokens, and manage wallets — all through the Wenrwa trading platform.
+Create wallets, trade any Solana token, check balances, batch swaps via cart, explore 90+ real-world asset (RWA) tokens, and manage wallets — all through the Wenrwa trading platform.
 
 ## Prerequisites
 
